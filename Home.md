@@ -21,4 +21,13 @@ On Chrome...
 1. https://davapps.com/
 1. https://ssyoutube.com/en741dP/
 
+# Video Audio Transcribe into SubTitles
 
+1. https://editor.flixier.com/transcribe
+![Video 2 Transcript](https://github.com/Mongoose2k3/Tools/assets/151067484/c680c298-e927-4f6d-bc4d-2ec911378f03)
+
+# Subtitles Translator
+
+1. https://www.syedgakbar.com/projects/dst
+
+![Subtitles or Transcripts Translator](https://github.com/Mongoose2k3/Tools/assets/151067484/65506b74-036d-48c3-b7e5-a66795b22790)
